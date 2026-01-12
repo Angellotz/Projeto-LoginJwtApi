@@ -1,0 +1,83 @@
+############################
+# Build / Output
+############################
+bin/
+obj/
+out/
+
+############################
+# Visual Studio
+############################
+.vs/
+.vscode/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+############################
+# Rider / JetBrains
+############################
+.idea/
+
+############################
+# Logs
+############################
+*.log
+logs/
+Logs/
+
+############################
+# Environment / Secrets
+############################
+appsettings.Development.json
+appsettings.Production.json
+appsettings.Staging.json
+secrets.json
+
+############################
+# JWT / Security
+############################
+*.pfx
+*.snk
+*.key
+*.pem
+
+############################
+# Database
+############################
+*.mdf
+*.ldf
+*.db
+*.sqlite
+*.bak
+
+############################
+# Tests
+############################
+TestResults/
+coverage/
+*.coverage
+*.coveragexml
+
+############################
+# OS files
+############################
+.DS_Store
+Thumbs.db
+
+############################
+# NuGet
+############################
+packages/
+.nuget/
+
+############################
+# Docker
+############################
+docker-compose.override.yml
+
+############################
+# Publish
+############################
+publish/
